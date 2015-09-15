@@ -15,4 +15,5 @@ Welcome to the dyncall wiki!
 * git pull --rebase
 
 ## Sync the hg dyncall repo to git repo
+* git-hg pull
 * git push
