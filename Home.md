@@ -2,13 +2,13 @@ Welcome to the dyncall wiki!
 
 # Sync Guide
 
-## if you don't have git-hg
+## if you didn't have git-hg
 * install https://github.com/cosmin/git-hg
 
-## if you don't clone the original dyncall repo
+## if you didn't clone the original dyncall repo
 * git-hg clone http://hg.dyncall.org/pub/dyncall/dyncall
 
-## if you don't add https://github.com/MoarVM/dyncall.git to your cloned original dyncall repo
+## if you didn't add https://github.com/MoarVM/dyncall.git to your cloned original dyncall repo
 * git remote add origin https://github.com/MoarVM/dyncall.git
 
 ## Sync the git repo to the hg dyncall repo
